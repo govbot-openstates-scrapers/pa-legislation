@@ -256,5 +256,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": "13:30:52 ERROR openstates: Bill HB 2408 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-11-29": {
+    "warning_count": 7,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "12:46:31 WARNING openstates: no session provided, using active sessions: {'2025-2026'}",
+      "13:07:34 WARNING openstates: Skipping SB 1457 https://www.palegis.us/legislation/bills/2025/sb1457, No title found",
+      "13:12:08 WARNING openstates: Skipping SR 376 https://www.palegis.us/legislation/bills/2025/sr376, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "    report = do_update(args, other, juris) "
   }
 }
