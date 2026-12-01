@@ -280,5 +280,17 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "15:59:02 ERROR openstates: Bill HB 2787 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-01": {
+    "warning_count": 5,
+    "error_count": 4,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "22:03:11 WARNING openstates: no session provided, using active sessions: {'2025-2026'}",
+      "22:15:41 WARNING openstates: Skipping SB 707 https://www.palegis.us/legislation/bills/2025/sb707, No title found",
+      "22:26:54 WARNING openstates: Skipping SR 30 https://www.palegis.us/legislation/bills/2025/sr30, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "23:07:50 ERROR openstates: Bill HB 2408 did not scrape due to the page scraping error. Skip "
   }
 }
