@@ -372,5 +372,16 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "19:23:10 ERROR openstates: Bill HB 2404 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-10": {
+    "warning_count": 2,
+    "error_count": 4,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "20:10:51 WARNING openstates: no session provided, using active sessions: {'2025-2026'}",
+      "21:21:31 WARNING openstates: Skipping HR 164 https://www.palegis.us/legislation/bills/2025/hr164, No title found"
+    ],
+    "failure_type": "P1_SHRINKING_OUTPUT",
+    "error_summary": "20:54:37 ERROR openstates: Bill HB 1338 did not scrape due to the page scraping error. Skip "
   }
 }
