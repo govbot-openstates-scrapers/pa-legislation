@@ -395,5 +395,13 @@
     ],
     "failure_type": "P1_SHRINKING_OUTPUT",
     "error_summary": "22:07:12 ERROR openstates: Bill HB 1418 did not scrape due to the page scraping error. Skip "
+  },
+  "2026-12-12": {
+    "warning_count": 0,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [],
+    "failure_type": "H4_SERVER_DOWN",
+    "error_summary": "    report = do_update(args, other, juris) "
   }
 }
